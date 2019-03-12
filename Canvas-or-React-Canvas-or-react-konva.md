@@ -16,7 +16,8 @@ Canvas can directly be used but that will lead to imperative coding style. Using
 - High number of open issues 👎
 - Last publish 2 years ago. 👎
 
-This is a bad option to use for the Pacman game.
+Also, the main strength of react-canvas is to draw DOM-like objects (images, texts) on canvas element in very performant way. The Pacman game will need to render graphics (_like circles, squares_)
+This is not a good option for the Pacman game.
 
 ## React-Konvo
 [react-konva](https://www.npmjs.com/package/react-konva) is quite a populat choice:
