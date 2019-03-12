@@ -1,4 +1,4 @@
-#How to use for rendering the Game?
+# Component for rendering the Game?
 
 We need to have a `GameState` using which the entire game can be rendered at any time.
 
@@ -26,5 +26,8 @@ This is a bad option to use for the Pacman game.
 - High number of weekly downloads(11,000) 👍
 - High number of open issues 👍
 - Last publish 2 days ago.👍
+
+Also, 
+>The purpose of react-konva is to reduce the complexity of the application and use well-known declarative way for drawing on canvas.
 
 Thus, we'll be using the React-Konvo for the game.
